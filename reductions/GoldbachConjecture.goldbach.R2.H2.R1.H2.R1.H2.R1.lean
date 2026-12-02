@@ -19,6 +19,7 @@ This file proves the odd squarefree divisor weight estimate and leaves only an e
 
 -- Reduction GoldbachConjecture.goldbach.R2.H2.R1.H2.R1.H2.R1 of step GoldbachConjecture.goldbach.R2.H2.R1.H2.R1.H2
 -- Credit: @cellwithdeath
+-- Contributors: ALing and Codex
 -- The finite certificate, Euler product and published Dusart input are documented
 -- in upstream PR 174324, comment 7358985652. This file is a reduction, not a proof of its inputs.
 
