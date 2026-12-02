@@ -46,7 +46,7 @@ if __name__=='__main__':
     for lo,hi,k in [(384,399,384),(384,399,399),(512,525,512),(512,525,525),(946,959,959)]:
         o=check_bank(lo,hi);assert o;low,high=o[5:7]
         for a in (low,(low+high)//2,high):
-            for delta in (-a//2+1,0,a//2):
+            for delta in (-(a//2),0,(a-1)//2):
                 for trial in range(1,500):
                     n=a*(trial+10000+k//2)+delta
                     if witness(lo,hi,k,n,a) is not None:break

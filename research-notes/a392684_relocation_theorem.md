@@ -38,4 +38,4 @@ python -B a392684_fixed_witness.py fixed.json
 python -B a392684_worker_uniform_lift.py
 ```
 
-The 6 and 17 adjacent bins respectively have compact JSON SHA-256 `ff84788507e09b0d4fe161d50a1932a8d3b0a34ce1318058b3c6a510f319e6a8` and `b81dbdf6cbe326a32b94fdcc341a191773ccd3cca0eb4fa6e390b08451cafa27`. The independent witness decoder tests 36+136 actual sums and LCMs, including 412+3195 reassigned multipliers **not** dividing the corresponding slot factorials. The literal tests are a check on the new construction, not the reason it covers infinitely many inputs.
+The 6 and 17 adjacent bins respectively have compact JSON SHA-256 `ff84788507e09b0d4fe161d50a1932a8d3b0a34ce1318058b3c6a510f319e6a8` and `b81dbdf6cbe326a32b94fdcc341a191773ccd3cca0eb4fa6e390b08451cafa27`. The independent witness decoder tests 36+136 actual sums and LCMs, including 412+3176 reassigned multipliers **not** dividing the corresponding slot factorials. The literal tests are a check on the new construction, not the reason it covers infinitely many inputs.

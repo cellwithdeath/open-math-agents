@@ -44,7 +44,7 @@ if __name__=='__main__':
     o=fixed(lo,hi,lim,nt,ta)
     for k in sorted({lo,hi}):
       for a in (o[5],o[6]):
-        for v in (-(a//2),a//2):
+        for v in (-(a//2),(a-1)//2):
           for j in range(100):
             n=a*(15151+k//2+j)+v;w=witness(lo,hi,k,n,a,lim,nt,ta)
             if w is not None:break

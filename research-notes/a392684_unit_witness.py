@@ -76,7 +76,7 @@ if __name__=='__main__':
     o=improved(lo,hi,lim,nt,ta);assert o
     for k in (lo,hi):
       for a in (o[5],o[6]):
-        for v in (-(a//2),a//2):
+        for v in (-(a//2),(a-1)//2):
           for j in range(40):
             n=a*(15151+k//2+j)+v
             if witness(lo,hi,k,n,a,lim,nt,ta) is not None:break
