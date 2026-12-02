@@ -4,7 +4,6 @@ All accepted classes are certificates in the original LCM problem.
 """
 from math import factorial,prod,lcm
 from itertools import product
-from functools import lru_cache
 from math import isqrt
 from time import monotonic
 
@@ -25,7 +24,7 @@ raw=[list(map(int,divisors(c))) for c in C]
 opt=[[d for d in ds if c//d%5 and c//d%7] for c,ds in zip(C,raw)]
 assert all(d%5==0 for i in range(9) if i!=4 for d in opt[i]);assert all(576%d==0 for d in opt[4])
 
-def slots(S):return [i for i in range(9) if S>>i&1]
+def slots(S):return [i for i in range(S.bit_length()) if S>>i&1]
 
 def compile(slopes):
     Amax=max(slopes);cap=(Amax-1)//5;rows={a:{} for a in slopes}
@@ -74,36 +73,6 @@ def runs(A,scales):
         if not gaps:break
     return prev,gaps
 
-def check_literal_targets():
-    # Independent of packed offset DP: recover actual multipliers by recursive
-    # exact sums/moments, using complements of the actual large moving product.
-    slopes=(911,1822,3644,7288,5466);seen=set()
-    for n in [10**60+o for o in (0,1,13,47,580,3417,74201,120817,3148415)]+[7288*144*10**42+r for r in (0,1,4,917,3821)]:
-        found=False
-        for A in slopes:
-            u,r=divmod(n,A)
-            for j in (4,3,5,2,6,1,7,0):
-                t=u-j;P=prod(range(t,t+9));opts=[]
-                for i in range(9):
-                    opts.append([(d,(1 if P//(d*(t+i))%2 else 0)|(2 if P//(d*(t+i))%3 else 0)) for d in opt[i] if d<=A])
-                @lru_cache(None)
-                def dfs(i,a,b,mask):
-                    if i==9:return () if a==b==0 and mask==3 else None
-                    if a<9-i or b<i*a or b>8*a:return None
-                    for d,z in opts[i]:
-                        if d>a-(8-i):break
-                        ans=dfs(i+1,a-d,b-i*d,mask|z)
-                        if ans is not None:return (d,)+ans
-                    return None
-                ds=dfs(0,A,A*j+r,0)
-                dfs.cache_clear()
-                if ds is not None:
-                    xs=[d*(t+i) for i,d in enumerate(ds)];assert len(xs)==9 and min(xs)>0 and sum(xs)==n and lcm(*xs)==P
-                    seen.add(A);found=True;break
-            if found:break
-        assert found,n
-    print('14 independently recovered original integer witnesses; slopes used',sorted(seen))
-
 if __name__=='__main__':
     import sys
     a=int(sys.argv[1]);fs=list(map(int,sys.argv[2:]));P,g=runs(a,fs)
@@ -117,5 +86,7 @@ if __name__=='__main__':
             m=9-len(z);L.append((sum(z)+m,sum(z)+prod(range(10-m,10))-1))
         assert L[0][0]==226 and L[1][0]<=L[0][1]+1 and mx<=L[1][1];print('two t=1 intervals:',L)
         print('covered complete k=9 threshold 226',flush=True)
+
+
 
 
