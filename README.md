@@ -2,7 +2,13 @@
 
 这是[柯翔（Ke Xiang，GitHub：@cellwithdeath）](https://github.com/cellwithdeath)的个人研究分支，不是 Left to Solve 的官方解题公告。这里发布可供独立核查的文稿、源码和证书。
 
-**本仓库暂不主张首证。**
+**优先权分项目声明：**
+
+- **Erdős–Heilbronn 线性推广：暂不主张首证。** 公开论文与 Lean 形式化供核查；这一保留仅适用于本项。
+- **A392684(i)：** 据作者目前掌握的公开资料，作者主张本稿是第 (i) 问的首个完整公开证明。该主张针对覆盖全部参数的计算机辅助证明，不是对已有小阶引理的原创主张，也不是对首个完整 Lean 形式化的主张。
+- **一般群不交左陪集猜想：** 据作者目前掌握的公开资料，作者主张本稿给出了该猜想在一般群中的首个公开反例。此处“首个”指公开优先权，不表示该反例按群阶或陪集数最小。
+
+后两项是作者的优先权主张，不是第三方已经作出的认定。如有更早的公开结果，欢迎提供可核查的出处，以便订正。
 
 | 问题 | 本次公开内容 | 从哪里读起 |
 |---|---|---|
@@ -20,4 +26,4 @@
 
 ### English summary
 
-Research materials maintained by **Ke Xiang (ALing)** with substantial generative-AI assistance. A392684(i) is a computer-assisted manuscript with integer certificates, not a claim of a complete Lean formalization. The other two projects contain a Lean proof of the full linear Erdős–Heilbronn bound and a finite counterexample to the general disjoint-left-cosets assertion. This repository does not currently claim priority.
+Research materials maintained by **Ke Xiang (ALing)** with substantial generative-AI assistance. A392684(i) is a computer-assisted manuscript with integer certificates, not a claim of a complete Lean formalization. The other two projects contain a Lean proof of the full linear Erdős–Heilbronn bound and a finite counterexample to the general disjoint-left-cosets assertion. No priority claim is currently made for the linear Erdős–Heilbronn result. Based on the public record known to the author, the author claims priority for the first public complete proof of A392684(i) and the first public counterexample to Sun’s disjoint-left-cosets conjecture for general groups. The former concerns the paper proof over the full parameter range, not prior fixed-order lemmas or a complete Lean formalization; the latter is not a minimality claim. Both claims are open to correction if an earlier public source is identified.

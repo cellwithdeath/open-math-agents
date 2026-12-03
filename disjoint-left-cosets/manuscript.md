@@ -2,7 +2,7 @@
 
 **Ke Xiang (ALing)** · AI-assisted manuscript, 3 December 2026. See [contributions and disclosure](../README.md#贡献与声明).
 
-**Theorem.** There is a group of order 12,960 and a family of 2,161 pairwise disjoint left cosets of subgroups in it for which every pair of subgroup indices has gcd **2,160**. This disproves Conjecture 1.2 of Zhi-Wei Sun, *Finite covers of groups by cosets or subgroups*, Internat. J. Math. 17 (2006), as restated by Sun in MathOverflow question 316709. It does not disprove the specialization to the integers. No minimality or award/priority determination is asserted.
+**Theorem.** There is a group of order 12,960 and a family of 2,161 pairwise disjoint left cosets of subgroups in it for which every pair of subgroup indices has gcd **2,160**. This disproves Conjecture 1.2 of Zhi-Wei Sun, *Finite covers of groups by cosets or subgroups*, Internat. J. Math. 17 (2006), as restated by Sun in MathOverflow question 316709. It does not disprove the specialization to the integers. To the author’s knowledge, this is the first publicly documented counterexample to the general-group conjecture. This is a priority claim by the author, not a claim of minimality or a prize determination.
 
 ### The two small tables
 
