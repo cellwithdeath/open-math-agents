@@ -1,0 +1,33 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+mathlib manifest revision: 0df444a360eaa60ab8c11dca51a86af692955474
+CHECK SunBase.lean sha256=6DD9FE307D92A29E1D3676A7B93D56F862D84F783069AD32D46191E50E6ABC51
+EXIT 0
+CHECK SunPerm.lean sha256=E28B0516B5FD747FDDD32E887D4C2D26F9C07B4D3AD8D7A3026D98B008088F7F
+EXIT 0
+CHECK SunGeometry.lean sha256=C0CBA26C14934C9587254720541FD959024F63E73A6740A827531BA327FEE8F9
+EXIT 0
+CHECK SunTiles.lean sha256=E1140B65D79AFE524ADF95CCB0CAC0C85EAF22C5FFDEF5F9285E266D61F69CC4
+EXIT 0
+CHECK Sun316709.lean sha256=4506E37CD7E64B9C00C42191E541ED0A3A776364BAB14FB1A85C01028455B80A
+'Sun316709.explicit_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ hi_sep._native.native_decide.ax_1_1,
+ hi_size._native.native_decide.ax_1_1,
+ hi_valid._native.native_decide.ax_1_1,
+ lo_sep._native.native_decide.ax_1_1,
+ lo_size._native.native_decide.ax_1_1,
+ lo_subset._native.native_decide.ax_1_1,
+ lo_valid._native.native_decide.ax_1_1]
+'Sun316709.not_sun_disjoint_left_cosets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ hi_sep._native.native_decide.ax_1_1,
+ hi_size._native.native_decide.ax_1_1,
+ hi_valid._native.native_decide.ax_1_1,
+ lo_sep._native.native_decide.ax_1_1,
+ lo_size._native.native_decide.ax_1_1,
+ lo_subset._native.native_decide.ax_1_1,
+ lo_valid._native.native_decide.ax_1_1]
+EXIT 0
+PASS: 5/5 modules, all exit codes 0.
